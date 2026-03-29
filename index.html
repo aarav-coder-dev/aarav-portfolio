@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aarav | Web Developer</title>
+    <meta name="description" content="Portfolio of Aarav, a self-taught website developer from Kerala, India.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Aarav<span>.dev</span></a>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <p class="greeting">Hi there, I'm</p>
+                    <h1 class="name">Aarav</h1>
+                    <h2 class="title">Website Developer</h2>
+                    <p class="bio">I'm a passionate self-taught developer from Kerala, India. I specialize in crafting beautiful, responsive, and performance-optimized websites that provide exceptional user experiences.</p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-outline">Let's Talk</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/aarav-coder-dev" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.instagram.com/aarav_a_new/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <img src="assets/hero_avatar.png" alt="Aarav - Web Developer" id="hero-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Skills & <span>Expertise</span></h2>
+                    <p>Technologies and tools I use to build modern digital experiences.</p>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fab fa-html5 skill-icon" style="color: #e34f26;"></i>
+                        <h3>HTML5</h3>
+                        <p>Semantic & Accessible Structure</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-css3-alt skill-icon" style="color: #1572b6;"></i>
+                        <h3>CSS3</h3>
+                        <p>Modern layouts, Animations, & Responsive Design</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-js-square skill-icon" style="color: #f7df1e;"></i>
+                        <h3>JavaScript</h3>
+                        <p>ES6+, DOM Manipulation, & Async JS</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-react skill-icon" style="color: #61dafb;"></i>
+                        <h3>React</h3>
+                        <p>Component-Based UI & State Management</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-git-alt skill-icon" style="color: #f05032;"></i>
+                        <h3>Git & GitHub</h3>
+                        <p>Version Control & Collaboration</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-mobile-alt skill-icon" style="color: #a8b9e0;"></i>
+                        <h3>Responsive Design</h3>
+                        <p>Mobile-First & Cross-Browser Compatibility</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured <span>Projects</span></h2>
+                    <p>Some of my recent work that showcases my digital craft.</p>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card coming-soon">
+                        <div class="project-info" style="text-align: center; padding: 4rem 2rem;">
+                            <i class="fas fa-rocket" style="font-size: 3rem; color: var(--accent-color); margin-bottom: 1.5rem;"></i>
+                            <h3>Coming Soon</h3>
+                            <p>Exciting new projects are currently in development. Stay tuned for updates!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>My <span>Services</span></h2>
+                    <p>What I bring to the table for your ideas.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Building fast, responsive, and robust websites from scratch tailored to your exact needs.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3>UI/UX Design Implementation</h3>
+                        <p>Transforming beautiful designs into pixel-perfect, interactive frontend applications.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-tachometer-alt"></i>
+                        </div>
+                        <h3>Performance Optimization</h3>
+                        <p>Improving site speed, accessibility, and SEO to help you reach a wider audience effectively.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h2>Let's <span>Connect</span></h2>
+                        <p>Ready to start your next project with me? I'm currently available for freelance work and full-time opportunities.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Kerala, India</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>hello@aarav.dev</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-wrapper">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                Send Message <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Aarav. Crafted with <i class="fas fa-heart"></i> in Kerala.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
